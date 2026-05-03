@@ -1,0 +1,23 @@
+<div class="container mt-5">
+
+  <ul class="nav nav-pills">
+    <li *ngFor="let tab of tabs" class="nav-item">
+      
+      <a href="javascript:;" 
+         class="nav-link"
+         [class.active]="selectedTab === tab"
+         (click)="selectTab(tab)">
+         
+         {{ tab | uppercase }}
+      </a>
+
+    </li>
+  </ul>
+
+  <div class="tabContent mt-3">
+    <p class="alert alert-info">
+      {{ tabContent[selectedTab] }}
+    </p>
+  </div>
+
+</div>

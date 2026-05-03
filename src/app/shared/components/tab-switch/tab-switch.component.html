@@ -1,0 +1,68 @@
+<div class="container mt-5">
+    <ul class="nav nav-pills" style="list-style-type: none;display: flex; gap: 30px;">
+        <li class="nav-item">
+            <a [ngClass]="{active:selectedSkill.toLowerCase().includes('html')}" href="javascript:;" 
+                (click)="ontabchange('html')" class="nav-link">HTML</a>
+        </li>
+        <li class="nav-item">
+            <a href="javascript:;" [ngClass]="{active:selectedSkill.toLowerCase().includes('css')}"
+                (click)="ontabchange('css')" class="nav-link">css</a>
+        </li>
+        <li class="nav-item">
+            <a href="javascript:;" [ngClass]="{active:selectedSkill.toLowerCase().includes('javascript')}"
+                (click)="ontabchange('javascript')" class="nav-link">javascript</a>
+        </li>
+        <li class="nav-item">
+            <a href="javascript:;" [ngClass]="{active:selectedSkill.toLowerCase().includes('bootstrap')}"
+                (click)="ontabchange('bootstrap')" class="nav-link">bootstrap</a>
+        </li>
+        <li class="nav-item">
+            <a href="javascript:;" [ngClass]="{active:selectedSkill.toLowerCase().includes('git')}"
+                (click)="ontabchange('git')" class="nav-link">git</a>
+        </li>
+        <li class="nav-item">
+            <a href="javascript:;" [ngClass]="{active:selectedSkill.toLowerCase().includes('angular')}"
+                (click)="ontabchange('angular')" class="nav-link">angular</a>
+        </li>
+    </ul>
+
+<ng-container [ngSwitch]="selectedSkill">  
+     <div>
+            <p *ngSwitchCase="'html'" class="alert alert-info"><strong>HTML</strong>Lorem ipsum dolor sit amet
+                consectetur adipisicing elit.
+                Fugiat, velit sapiente blanditiis suscipit fugit quasi dolorem odit debitis, sunt mollitia sequi quos,
+                nihil eos consequatur provident! Dolor nam perferendis odio, reprehenderit quod ab illum!</p>
+        </div>
+        <div>
+            <p *ngSwitchCase="'css'" class="alert alert-info"><strong>CSS</strong>Lorem ipsum dolor sit amet
+                consectetur adipisicing elit.
+                Fugiat, velit sapiente blanditiis suscipit fugit quasi dolorem odit debitis, sunt mollitia sequi quos,
+                nihil eos consequatur provident! Dolor nam perferendis odio, reprehenderit quod ab illum!</p>
+         </div>
+        <div>
+            <p *ngSwitchCase="'javascript'" class="alert alert-info"><strong>JAVASCRIPT</strong>Lorem ipsum dolor
+                sit amet consectetur adipisicing elit.
+                Fugiat, velit sapiente blanditiis suscipit fugit quasi dolorem odit debitis, sunt mollitia sequi quos,
+                nihil eos consequatur provident! Dolor nam perferendis odio, reprehenderit quod ab illum!</p>
+        </div>
+        <div>
+            <p *ngSwitchCase="'bootstrap'" class="alert alert-info"><strong>BOOTSRAP</strong>Lorem ipsum dolor sit
+                amet consectetur adipisicing elit.
+                Fugiat, velit sapiente blanditiis suscipit fugit quasi dolorem odit debitis, sunt mollitia sequi quos,
+                nihil eos consequatur provident! Dolor nam perferendis odio, reprehenderit quod ab illum!</p>
+        </div>
+        <div>
+            <p *ngSwitchCase="'git'" class="alert alert-info"><strong>git</strong>Lorem ipsum dolor sit amet
+                consectetur adipisicing elit.
+                Fugiat, velit sapiente blanditiis suscipit fugit quasi dolorem odit debitis, sunt mollitia sequi quos,
+                nihil eos consequatur provident! Dolor nam perferendis odio, reprehenderit quod ab illum!</p>
+        </div>
+        <div>
+            <p *ngSwitchCase="'angular'" class="alert alert-info"><strong>Angular</strong>Lorem ipsum dolor sit
+                amet consectetur adipisicing elit.
+                Fugiat, velit sapiente blanditiis suscipit fugit quasi dolorem odit debitis, sunt mollitia sequi quos,
+                nihil eos consequatur provident! Dolor nam perferendis odio, reprehenderit quod ab illum!</p>
+        </div>
+</ng-container>
+
+</div>

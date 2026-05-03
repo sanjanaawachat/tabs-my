@@ -1,0 +1,29 @@
+<ul class="nav nav-pills" style="list-style-type: none; display: flex; gap: 30px;">
+  <li *ngFor="let tab of tabs" class="nav-item">
+    
+    <a href="javascript:;" 
+       class="nav-link"
+       [class.active]="selectedSkill === tab.skillframework"
+       (click)="ontabchange(tab.skillframework)">
+       
+       {{ tab.skillframework | uppercase }}
+    </a>
+
+  </li>
+</ul>
+
+<ng-container [ngSwitch]="selectedSkill">
+
+  <p *ngSwitchCase="'html'" class="alert alert-info">
+    {{ tabs[0].content }}
+  </p>
+
+  <p *ngSwitchCase="'css'" class="alert alert-warning">
+    {{ tabs[1].content }}
+  </p>
+
+  <p *ngSwitchCase="'angular'" class="alert alert-success">
+    {{ tabs[2].content }}
+  </p>
+
+</ng-container>
