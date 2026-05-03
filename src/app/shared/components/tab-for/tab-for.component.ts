@@ -8,7 +8,7 @@ import { Component, ContentChild, OnInit } from '@angular/core';
 export class TabForComponent implements OnInit {
 
   ngOnInit(): void {
-    throw new Error('Method not implemented.');
+  
   }
  
 tabs: string[] = ['html', 'css', 'javascript', 'bootstrap', 'git', 'angular'];
